@@ -1,0 +1,6 @@
+{
+  "name": "Strativa Consulting",
+  "description": "Enterprise mobile field service management, job cards, quotes, invoicing, image attachments, and PDF preview & sharing app for Strativa Consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
